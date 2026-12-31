@@ -86,7 +86,7 @@
 
 ---
 
-**Shelf Monitoring and Restock Forecasting with Computer Vision**
+**Shelf Monitoring and Restock Forecasting with Computer Vision** &nbsp; [![Repo](https://img.shields.io/badge/→_Repo-0F5C66?style=flat&logoColor=white)](https://github.com/Ally0601/Replenishment-System)
 <br/>
 <sub>Bachelor's thesis. A camera spots which products are running low on a shop shelf, and a forecasting model suggests what to restock next.</sub>
 <br/>
