@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 280" role="img" aria-label="Oracle HCM Business Process Certified Foundations Associate Rel 2">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1f2a"/><stop offset="1" stop-color="#0f5c66"/></linearGradient></defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}</style>
+<rect x="1.5" y="1.5" width="437" height="277" rx="18" fill="url(#g)" stroke="#2dd4bf" stroke-opacity=".45" stroke-width="2"/>
+<g fill="none" stroke="#5eead4" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"><path d="M376 62l-8 30 18-10 18 10-8-30"/><circle cx="386" cy="46" r="20"/><path d="M378 46l6 6 11-12"/></g>
+<text x="28" y="54" font-size="20" font-weight="700" fill="#5eead4" letter-spacing="2">ORACLE</text>
+<text x="28" y="122" font-size="34" font-weight="700" fill="#ffffff">HCM Business</text>
+<text x="28" y="162" font-size="34" font-weight="700" fill="#ffffff">Process</text>
+<text x="28" y="212" font-size="25" font-weight="400" fill="#cbd5e1">Certified Foundations</text>
+<text x="28" y="244" font-size="25" font-weight="400" fill="#cbd5e1">Associate, Rel 2</text>
+</svg>
