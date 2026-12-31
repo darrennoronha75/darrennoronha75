@@ -96,7 +96,7 @@
 
 ## Passion Projects
 
-**Floor −100** &nbsp; [![Play](https://img.shields.io/badge/→_Play-0F5C66?style=flat&logoColor=white)](https://floor-100.vercel.app/)
+**Floor −100** &nbsp; [![Play](https://img.shields.io/badge/→_Play-0F5C66?style=flat&logoColor=white)](https://floor-100.vercel.app/) [![Repo](https://img.shields.io/badge/→_Repo-0F5C66?style=flat&logo=github&logoColor=white)](https://github.com/darrennoronha75/floor-100)
 <br/>
 <sub>An interactive story told through a lift ride down a hundred floors. Built with Claude.</sub>
 <br/>
