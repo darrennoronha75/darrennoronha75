@@ -78,19 +78,19 @@
 
 ## Featured Projects
 
-**Truck Access to the Port of Hamburg**
+**Quantifying Closure Impacts on Truck Access to the Port of Hamburg**
 <br/>
 <sub>Simulates how closing arterial roads changes delivery times, using a network model of the roads around the port and live traffic data. 🚧 In progress</sub>
 <br/>
-<sub>`Python` `pandas` `GeoPandas` `Streamlit` `Mobilithek`</sub>
+<sub>`Python` `pandas` `GeoPandas` `Streamlit` `Jupyter` `Mobilithek`</sub>
 
 ---
 
-**Shelf Monitoring and Restock Forecasting**
+**Shelf Monitoring and Restock Forecasting with Computer Vision**
 <br/>
 <sub>Bachelor's thesis. A camera spots which products are running low on a shop shelf, and a forecasting model suggests what to restock next.</sub>
 <br/>
-<sub>`Computer Vision` `YOLOv2` `DPT` `LightGBM`</sub>
+<sub>`Python` `YOLOv2` `DPT` `LightGBM`</sub>
 
 ---
 
