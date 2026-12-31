@@ -78,7 +78,7 @@
 
 ## Featured Projects
 
-**Quantifying Closure Impacts on Truck Access to the Port of Hamburg** &nbsp; [![GitLab](https://img.shields.io/badge/→_GitLab-0F5C66?style=flat&logo=gitlab&logoColor=white)](https://collaborating.tuhh.de/ciz1749/mls_dams_rp)
+**Quantifying Closure Impacts on Truck Access to the Port of Hamburg** &nbsp; [![Repo](https://img.shields.io/badge/→_Repo-0F5C66?style=flat&logo=gitlab&logoColor=white)](https://collaborating.tuhh.de/ciz1749/mls_dams_rp)
 <br/>
 <sub>Simulates how closing arterial roads changes delivery times, using a network model of the roads around the port and live traffic data. 🚧 In progress</sub>
 <br/>
@@ -86,7 +86,7 @@
 
 ---
 
-**Shelf Monitoring and Restock Forecasting with Computer Vision** &nbsp; [![Repo](https://img.shields.io/badge/→_Repo-0F5C66?style=flat&logoColor=white)](https://github.com/Ally0601/Replenishment-System)
+**Shelf Monitoring and Restock Forecasting with Computer Vision** &nbsp; [![Repo](https://img.shields.io/badge/→_Repo-0F5C66?style=flat&logo=github&logoColor=white)](https://github.com/Ally0601/Replenishment-System)
 <br/>
 <sub>Bachelor's thesis. A camera spots which products are running low on a shop shelf, and a forecasting model suggests what to restock next.</sub>
 <br/>
@@ -106,7 +106,7 @@
 
 ## Coding Practice
 
-**Competitive Coding** &nbsp; [![Repo](https://img.shields.io/badge/→_Repo-0F5C66?style=flat&logoColor=white)](https://github.com/darrennoronha75/CompetitiveCoding)
+**Competitive Coding** &nbsp; [![Repo](https://img.shields.io/badge/→_Repo-0F5C66?style=flat&logo=github&logoColor=white)](https://github.com/darrennoronha75/CompetitiveCoding)
 <br/>
 <sub>I am trying to build a LeetCode habit, and this repository helps me keep the solutions I am writing organized.</sub>
 <br/>
