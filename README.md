@@ -94,6 +94,12 @@
 
 ---
 
+More on my [projects page](https://darrennoronha.dev/en/projects/). I also publish [study notes](https://darrennoronha.dev/en/writing/notes/) on reinforcement learning and advanced machine learning.
+
+---
+
+## Passion Projects
+
 **Floor −100** &nbsp; [![Play](https://img.shields.io/badge/→_Play-0F5C66?style=flat&logoColor=white)](https://floor-100.vercel.app/)
 <br/>
 <sub>An interactive story told through a lift ride down a hundred floors. Built with Claude.</sub>
@@ -102,15 +108,13 @@
 
 ---
 
+## Coding Practice
+
 **Competitive Coding** &nbsp; [![Repo](https://img.shields.io/badge/→_Repo-0F5C66?style=flat&logoColor=white)](https://github.com/darrennoronha75/CompetitiveCoding)
 <br/>
-<sub>My solutions to problems on arrays, strings, recursion and basic maths, plus notes on finding primes efficiently.</sub>
+<sub>I am trying to build a LeetCode habit, and this repository helps me keep the solutions I am writing organized.</sub>
 <br/>
 <sub>`C++` `Python` `Algorithms`</sub>
-
----
-
-More on my [projects page](https://darrennoronha.dev/en/projects/). I also publish [study notes](https://darrennoronha.dev/en/writing/notes/) on reinforcement learning and advanced machine learning.
 
 ---
 
