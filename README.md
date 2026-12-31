@@ -118,8 +118,8 @@
 
 <div align="center">
 
-<img src="certs/oracle-data-management.svg" alt="Oracle Cloud Data Management 2022 Foundations Certified Associate" width="215"/>
-<img src="certs/oracle-hcm.svg" alt="Oracle HCM Business Process Certified Foundations Associate Rel 2" width="215"/>
-<img src="certs/apps2fusion-plsql.svg" alt="Oracle Database 11g: Program with PL/SQL (Apps2Fusion)" width="215"/>
+<img src="certs/oracle-data-management.svg" alt="Oracle Cloud Data Management 2022 Foundations Certified Associate" width="180"/>
+<img src="certs/oracle-hcm.svg" alt="Oracle HCM Business Process Certified Foundations Associate Rel 2" width="180"/>
+<img src="certs/apps2fusion-plsql.svg" alt="Oracle Database 11g: Program with PL/SQL (Apps2Fusion)" width="180"/>
 
 </div>
