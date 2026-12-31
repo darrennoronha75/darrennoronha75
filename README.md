@@ -94,10 +94,6 @@
 
 ---
 
-More on my [projects page](https://darrennoronha.dev/en/projects/). I also publish [study notes](https://darrennoronha.dev/en/writing/notes/) on reinforcement learning and advanced machine learning.
-
----
-
 ## Passion Projects
 
 **Floor −100** &nbsp; [![Play](https://img.shields.io/badge/→_Play-0F5C66?style=flat&logoColor=white)](https://floor-100.vercel.app/)
