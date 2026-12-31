@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-label="Darren Noronha. Software engineer and soon-to-be data scientist, Hamburg">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1f2a"/><stop offset="1" stop-color="#0f5c66"/></linearGradient>
+<clipPath id="c"><rect width="1200" height="300" rx="16"/></clipPath>
+</defs>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;text-anchor:middle}
+.l{opacity:0;animation:f 12s infinite}
+.b{animation-delay:4s}.c{animation-delay:8s}
+@keyframes f{0%{opacity:0}4%,29%{opacity:1}33%,100%{opacity:0}}
+.w{animation:m 14s linear infinite}.v{animation-duration:22s}
+@keyframes m{to{transform:translateX(-600px)}}
+@media (prefers-reduced-motion:reduce){.l,.w{animation:none}.a{opacity:1}}
+</style>
+<g clip-path="url(#c)">
+<rect width="1200" height="300" fill="url(#g)"/>
+<path class="w v" fill="#2dd4bf" opacity=".14" d="M0 245q150-36 300 0t300 0t300 0t300 0t300 0t300 0V300H0Z"/>
+<path class="w" fill="#5eead4" opacity=".18" d="M0 265q150 28 300 0t300 0t300 0t300 0t300 0t300 0V300H0Z"/>
+<text x="600" y="112" font-size="62" font-weight="700" fill="#fff">Darren Noronha</text>
+<text x="600" y="156" font-size="24" fill="#99f6e4">Software Engineer | Soon-to-be Data Scientist | Hamburg</text>
+<g font-size="21" fill="#e2e8f0">
+<text class="l a" x="600" y="206">M.Sc. Data Science at TU Hamburg</text>
+<text class="l b" x="600" y="206">Working student at Airbus, A320 programme</text>
+<text class="l c" x="600" y="206">Open to full-time data roles from mid-2027</text>
+</g></g></svg>
