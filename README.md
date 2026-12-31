@@ -78,7 +78,7 @@
 
 ## Featured Projects
 
-**Quantifying Closure Impacts on Truck Access to the Port of Hamburg**
+**Quantifying Closure Impacts on Truck Access to the Port of Hamburg** &nbsp; [![GitLab](https://img.shields.io/badge/→_GitLab-0F5C66?style=flat&logo=gitlab&logoColor=white)](https://collaborating.tuhh.de/ciz1749/mls_dams_rp)
 <br/>
 <sub>Simulates how closing arterial roads changes delivery times, using a network model of the roads around the port and live traffic data. 🚧 In progress</sub>
 <br/>
